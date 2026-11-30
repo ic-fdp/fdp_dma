@@ -1,0 +1,11 @@
+out_flow/
+logs/
+out_iv/
+mut/
+*.log
+*.vcd
+*.fsdb
+*.vvp
+*.bak_*
+__pycache__/
+a.out
